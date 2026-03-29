@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kolaborasa - Login</title>
+        <link rel="stylesheet" href="(1). Style.css">
+    </head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+          <a href="1. Landing Page.html" class="logo-text">Kolaborasa</a>
+        </div>
+        <div class="nav-links">
+            <a href="2. Login Page.html">Login</a>
+            <a href="3.Signup Page.html">Sign Up</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="login-card">
+            <div class="login-form">
+                <h1>Welcome Back!</h1>
+                <form id="loginForm" action="proses_login.php" method="POST">
+                    <div class="input-group">
+                        <label>Nama</label>
+                        <input type="text" name="nama" placeholder="Enter your name" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" name="password" placeholder="Enter your password" required>
+                    </div>
+                    <div class="options">
+                        <label><input type="checkbox"> Remember Me</label>
+                    </div>
+                    <button type="submit" class="btn-login">Login</button>
+                    <button type="button" class="btn-google">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="G">Sign in with Google
+                    </button>
+                </form>
+                <p class="signup-text">Don't have an Account? <a href="3.Signup Page.html">Sign up</a></p>
+            </div>
+            
+            <div class="login-image"></div>
+        </div>
+    </div>
+
+<!--Bagian Footer-->
+    <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <div class="footer-logo">
+                <img src="logo.png" alt="Kolaborasa Logo">
+            </div>
+            <h2 class="brand-name">KOLABORASA</h2>
+            <p class="brand-slogan">"Your gateway to seamless collaboration."</p>
+            <div class="footer-contact">
+                <p><strong>Contact Us:</strong></p>
+                <p>+62 812 3456 7890</p>
+                <p>info@kolaborasa.id</p>
+            </div>
+          </div>
+
+        <div class="footer-links-wrapper">
+            <div class="footer-column">
+                <h3>COMPANY</h3>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>RESOURCES</h3>
+                <ul>
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">News</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>LEGAL</h3>
+                <ul>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cookies Policy</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <hr class="footer-divider">
+
+    <div class="footer-bottom">
+        <p class="copyright">© 2025 Kolaborasa Inc. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="#"><img src="Instagram Logo.png" alt="Instagram"></a>
+        </div>
+    </div>
+    </footer>
+    
+    <script src="Script.js"></script>
+
+</body>
+</html>
